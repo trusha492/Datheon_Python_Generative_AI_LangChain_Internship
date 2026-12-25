@@ -94,8 +94,8 @@ Through these projects, I gained practical experience in:
 - Agent Studio
 - Nexus AI Chatbot
 
-![Output](<Screenshot 2026-12-25 131505.png>)
-![Output2](<Screenshot 2026-12-25 131505-1.png>)
+![Nexus AI](./nexius-ai-chatbot/Screenshot%202026-12-25%20131505.png)
+![Nexus AI](./nexius-ai-chatbot/screenshots/Screenshot%202026-12-25%20131505.png)
 
 ## Author
 
