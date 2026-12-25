@@ -13,7 +13,7 @@ allows users to upload documents and ask questions.
 - Google Gemini answer generation
 - Conversation memory and source citations
 
-[View Task 2](./Task_2_Document_QA_RAG/)
+[View Task 2](./document-qa-rag/)
 
 ## 🤖 Task 3 — Agent Studio
 
@@ -30,7 +30,7 @@ and executing appropriate tools for user queries.
 - Console and Streamlit interfaces
 - Tool execution tracking
 
-[View Task 3](./Task_3_Multi_Tool_AI_Agent/)
+[View Task 3](./multi-tool-ai-agent/)
 
 ## ✦ Task 4 — Nexus AI
 
@@ -48,7 +48,7 @@ and autonomous agent pipelines.
 - Context-aware conversation memory
 - Downloadable conversations
 
-[View Task 4](./Task_4_Nexus_AI_Chatbot/)
+[View Task 4](./nexius-ai-chatbot/)
 
 ## 🛠️ Technologies Used
 
