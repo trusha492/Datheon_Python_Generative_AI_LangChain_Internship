@@ -94,7 +94,7 @@ Through these projects, I gained practical experience in:
 - Agent Studio
 - Nexus AI Chatbot
 
-(![Nexus AI](<Screenshot 2026-12-25 131701.png>))
+![Nexus AI](<Screenshot 2026-12-25 131701.png>)
 ![Nexus AI](<Screenshot 2026-12-25 133224.png>)
 
 ## Author
