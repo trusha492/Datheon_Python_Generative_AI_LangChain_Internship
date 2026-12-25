@@ -94,7 +94,8 @@ Through these projects, I gained practical experience in:
 - Agent Studio
 - Nexus AI Chatbot
 
-GitHub Profile: https://github.com/trusha492
+![Output](<Screenshot 2026-12-25 131505.png>)
+![Output2](<Screenshot 2026-12-25 131505-1.png>)
 
 ## Author
 
