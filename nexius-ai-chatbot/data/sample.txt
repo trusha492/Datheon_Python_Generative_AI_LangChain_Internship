@@ -1,0 +1,13 @@
+TechNova Solutions - Company Sales Report
+
+January Sales: 45000 INR
+February Sales: 55000 INR
+March Sales: 62000 INR
+April Sales: 48000 INR
+
+Total Employees: 25
+
+Department: Artificial Intelligence and Data Science
+
+The company focuses on machine learning,
+generative AI and business automation.

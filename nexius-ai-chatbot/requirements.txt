@@ -1,0 +1,13 @@
+streamlit>=1.40,<2
+langchain>=1.0,<2
+langchain-core
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+fonttools
+ddgs
+python-dotenv

@@ -1,0 +1,6 @@
+langchain>=1.0,<2.0
+langchain-google-genai
+langchain-core
+ddgs
+python-dotenv
+pypdf
